@@ -1,7 +1,7 @@
 /**
  * @author https://github.com/acvetkov
  * @overview FF extension expected api
- * @see https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/bookmarks
+ * @see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/bookmarks
  */
 
 export default {
